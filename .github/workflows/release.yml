@@ -27,7 +27,7 @@ jobs:
              module.json > module.tmp && mv module.tmp module.json
 
       - name: Zip module
-        run: zip -r module.zip module.json scripts lang
+        run: zip -r module.zip module.json scripts lang styles
 
       - name: Upload release assets
         uses: softprops/action-gh-release@v2

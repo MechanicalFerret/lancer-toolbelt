@@ -4,6 +4,23 @@
     "Engaged": {
       "Name": "Automatic Engaged",
       "Hint": "Apply Engaged to mechs and NPCs that are adjacent to an opposing (friendly vs hostile) mech or NPC, and remove it when they separate. Engaged set by hand is never removed."
+    },
+    "Clocks": {
+      "Name": "Event Clocks",
+      "Hint": "Show a panel of event clocks at the top right, left of the sidebar. The GM can add clocks and count them up or down; players see them.",
+      "Add": "Add Clock",
+      "ClockName": "Name",
+      "Max": "Segments",
+      "Create": "Create",
+      "Category": "Category",
+      "Cat": {
+        "event": "Event",
+        "personal": "Personal",
+        "misc": "Misc"
+      },
+      "Shared": "Shared with players",
+      "NotShared": "Not Shared with Players",
+      "Share": "Share with players"
     }
   }
 }
