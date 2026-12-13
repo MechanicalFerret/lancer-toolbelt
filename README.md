@@ -8,12 +8,7 @@ Automations for the [LANCER](https://github.com/Eranziel/foundryvtt-lancer) syst
 Adds Engaged to mechs and NPCs adjacent to an opposing one, and removes it when they separate. Works on square, hex and gridless grids, in the viewed scene only. Engaged set by hand is left alone.
 
 **Event Clocks**
-A clock panel at the top right, left of the sidebar.
-- GM adds clocks with a name, 1-24 segments, a category (Event, Personal, Misc) and a share option.
-- Click a segment to set the clock to it. Click a lit segment to lower the clock to just below it.
-- Clocks are grouped by category. Empty categories are hidden.
-- Filter buttons and a collapse arrow, saved per user.
-- Clocks are hidden from players by default. The GM always sees all clocks.
+Adds a panel of clocks at the top right of the screen, next to the sidebar. The GM can add clocks with a name, a number of segments, and a category (Event, Personal or Misc), and fill them by clicking segments. Clocks are hidden from players until the GM shares them, and each player can filter by category or collapse the panel.
 
 Both features can be turned off in module settings.
 
