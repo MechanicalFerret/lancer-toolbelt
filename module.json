@@ -1,0 +1,17 @@
+{
+  "id": "lancer-toolbelt",
+  "title": "Lancer Toolbelt",
+  "description": "A collection of small automations for the LANCER system that it doesn't cover itself.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": 13, "verified": 13 },
+  "authors": [{ "name": "ferret" }],
+  "relationships": {
+    "systems": [
+      { "id": "lancer", "type": "system", "compatibility": { "minimum": "3.1.0" } }
+    ]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ]
+}

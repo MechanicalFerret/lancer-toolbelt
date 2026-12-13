@@ -1,0 +1,9 @@
+{
+  "LANCER-TOOLBELT": {
+    "Name": "Lancer Toolbelt",
+    "Engaged": {
+      "Name": "Automatic Engaged",
+      "Hint": "Apply Engaged to mechs and NPCs that are adjacent to an opposing (friendly vs hostile) mech or NPC, and remove it when they separate. Engaged set by hand is never removed."
+    }
+  }
+}
